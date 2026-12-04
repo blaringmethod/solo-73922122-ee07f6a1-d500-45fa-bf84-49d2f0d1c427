@@ -1,0 +1,8 @@
+services:
+  sightline-web:
+    build: .
+    image: sightline-review:latest
+    container_name: sightline-review
+    ports:
+      - "8080:80"
+    restart: unless-stopped
